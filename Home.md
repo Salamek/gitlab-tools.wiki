@@ -1,5 +1,5 @@
 # Welcome to the gitlab-tools wiki!
 
-1. Pull mirror configuration guide
-1. Push mirror configuration guide
+1. [Pull mirror configuration guide](https://github.com/Salamek/gitlab-tools/wiki/1.-Pull-mirror-configuration-guide)
+2. [Push mirror configuration guide](https://github.com/Salamek/gitlab-tools/wiki/2.-Push-mirror-configuration-guide)
 
