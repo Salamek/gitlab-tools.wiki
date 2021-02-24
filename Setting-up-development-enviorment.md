@@ -1,6 +1,7 @@
 ## Install required packages
 ```
-apt install python3-virtualenv virtualenv git redis rabbitmq
+apt update
+apt install python3-virtualenv virtualenv git redis rabbitmq build-essential python3-dev
 ```
 
 ## Clone project (you may clone your own fork)
@@ -15,7 +16,7 @@ cd gitlab-tools
 
 ## Create new virtualenv
 ```
-virtualenv -p /usr/bin/python3 venv
+virtualenv -p python3 venv
 ```
 
 ## Activate created virtualenv
